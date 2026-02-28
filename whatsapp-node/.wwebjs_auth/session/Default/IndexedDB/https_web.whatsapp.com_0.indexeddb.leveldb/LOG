@@ -1,0 +1,5 @@
+2026/02/27-16:30:37.316 3d8c Creating DB C:\Users\HP\Desktop\school\school\whatsapp-node\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb since it was missing.
+2026/02/27-16:30:37.349 3d8c Reusing MANIFEST C:\Users\HP\Desktop\school\school\whatsapp-node\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/27-16:33:44.066 3874 Level-0 table #5: started
+2026/02/27-16:33:44.108 3874 Level-0 table #5: 1004852 bytes OK
+2026/02/27-16:33:44.113 3874 Delete type=0 #3
